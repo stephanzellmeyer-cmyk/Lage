@@ -1,0 +1,134 @@
+{
+  "id": "2026-12",
+  "monat": "Dezember 2026",
+  "stand": "2. Dezember 2026",
+  "entwurf": true,
+  "gesamtlage": {
+    "stufe": "normal",
+    "titel": "Stabile Versorgungslage ohne kritische Vorkommnisse",
+    "text": "Die Bevölkerungsschutz-relevante Lage im Kanton Bern präsentiert sich im Berichtszeitraum (4. November – 2. Dezember 2026) als ruhig bis stabil. Es wurden keine grossflächigen, systemkritischen Störungen kritischer Infrastrukturen festgestellt. Die wenigen dokumentierten Ereignisse – eine schweizweite Resilienzverbesserung bei der Bahnstromversorgung, eine kurzzeitige Salt-Netzstörung sowie routinemässige lokale BKW-Netzunterbrüche – hatten keine nennenswerte operative Auswirkung auf den Kanton Bern."
+  },
+  "aktuelleLage": [
+    "Ruhige bis stabile Gesamtlage im Kanton Bern, keine grossflächigen Störungen kritischer Infrastrukturen festgestellt.",
+    "Schweizweite Verbesserung der Bahnstromversorgung durch die SBB seit 13. November 2026: Wiederherstellungszeit nach einem Blackout auf rund fünf Minuten verkürzt.",
+    "Mehrstündige, schweizweite Störung des Salt-Netzes (Festnetzinternet und Mobilfunk) am 18. November 2026, Schwerpunkt Genf/Waadt/Freiburg; der Kanton Bern war nur marginal betroffen.",
+    "Routinemässige, lokal begrenzte Stromunterbrüche im BKW-Verteilnetz in verschiedenen Berner Gemeinden, überwiegend geplant und ohne erkennbaren Zusammenhang untereinander.",
+    "Administrative Revision der Verordnung über den Sozialfonds für Verteidigung und Bevölkerungsschutz durch den Bundesrat am 25. November 2026, ohne unmittelbare operative Auswirkung.",
+    "Für die Sektoren Wasser, Lebensmittel, Medizin, Bargeld, Unterbringung und Sicherheit wurden im Berichtszeitraum keine konkreten, kantonal relevanten Vorkommnisse identifiziert."
+  ],
+  "entwicklungWochen": [
+    "Anfang November 2026: Kurze, lokal begrenzte Stromunterbrüche in der angrenzenden Region Aargau (Brugg/Rüfenach, Aarau), ohne direkten Bezug zum Kanton Bern.",
+    "Bis 10. November 2026: Mehrere lokale, meist geplante Netzunterbrüche im BKW-Verteilgebiet, u. a. in Köniz, Sonceboz-Sombeval, Toffen, Rüeggisberg, Grindelwald, Thun und Beatenberg.",
+    "13./14. November 2026: Die SBB nimmt nach erfolgreichen Tests ein automatisiertes System zur Wiederherstellung der Bahnstromversorgung nach einem Blackout schweizweit in Betrieb; der Wiederaufbau dauert neu rund fünf statt mehrere Stunden.",
+    "18. November 2026: Schweizweite Störung des Salt-Netzes (Festnetzinternet/Mobilfunk) von ca. 20:07 bis 22:56 Uhr, Schwerpunkt Genf, Waadt und Freiburg; eine offizielle Ursache wurde nicht kommuniziert.",
+    "24. November 2026: Nachberichterstattung bestätigt die neue automatisierte SBB-Lösung zur Wiederherstellung der Bahnstromversorgung.",
+    "25. November 2026: Der Bundesrat verabschiedet eine administrative Vereinfachung der Verordnung über den Sozialfonds für Verteidigung und Bevölkerungsschutz; die materiellen Leistungen bleiben unverändert."
+  ],
+  "tendenzen": [
+    "Das neue SBB-Wiederherstellungssystem für die Bahnstromversorgung bleibt im Dezember landesweit im Produktivbetrieb; bei einem allfälligen Blackout ist mit deutlich kürzeren Unterbruchszeiten zu rechnen, was sich positiv auf den Bahnverkehr im Raum Bern auswirkt.",
+    "Vereinzelte, kurzfristige Störungen einzelner Telekommunikationsanbieter sind im Winterhalbjahr nicht auszuschliessen, dürften aber nach bisherigem Muster rasch behoben werden und nur einzelne Regionen betreffen.",
+    "Die Häufung kleinerer, lokaler BKW-Netzunterbrüche ist im Winter witterungsbedingt nicht ungewöhnlich; ohne neue Grossereignisse ist von einer Fortsetzung des bisherigen, unauffälligen Musters auszugehen.",
+    "Für die übrigen Sektoren liegen keine Indizien vor, die auf eine Verschlechterung oder Verbesserung im Dezember hindeuten; die stabile Lage dürfte sich fortsetzen."
+  ],
+  "sektoren": [
+    {
+      "id": "wasser",
+      "name": "Wasserversorgung",
+      "icon": "💧",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Im Rahmen der Recherche internationaler Leitmedien konnten keine für den Kanton Bern relevanten Ereignisse zur Wasserversorgung identifiziert werden.",
+      "schweiz": "Im Berichtszeitraum wurden keine akuten Versorgungsstörungen bei der Wasserversorgung festgestellt.",
+      "bern": "Keine Vorkommnisse in der Wasserversorgung des Kantons Bern dokumentiert.",
+      "fazit": "Stabile Lage ohne Handlungsbedarf."
+    },
+    {
+      "id": "lebensmittel",
+      "name": "Lebensmittelversorgung",
+      "icon": "🥖",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine einschlägigen internationalen Berichte zu Lieferkettenstörungen oder Rückrufen mit Bezug zum Kanton Bern gefunden.",
+      "schweiz": "Keine konkreten Vorfälle wie Rückrufe oder Lieferengpässe im Berichtszeitraum identifiziert.",
+      "bern": "Keine Vorkommnisse in der Lebensmittelversorgung des Kantons Bern dokumentiert.",
+      "fazit": "Keine relevante Entwicklung im Berichtszeitraum."
+    },
+    {
+      "id": "medizin",
+      "name": "Medizinische Versorgung",
+      "icon": "🏥",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine einschlägigen internationalen Berichte zu akuten Kapazitätsengpässen mit Bezug zum Kanton Bern gefunden.",
+      "schweiz": "Keine dokumentierten akuten Kapazitätsengpässe oder Grossereignisse im Berichtszeitraum.",
+      "bern": "Keine Hinweise auf Überlastung oder Engpässe in Berner Spitälern im Berichtszeitraum.",
+      "fazit": "Keine relevante Entwicklung im Berichtszeitraum."
+    },
+    {
+      "id": "energie",
+      "name": "Energieversorgung",
+      "icon": "⚡",
+      "status": "normal",
+      "trend": "sinkend",
+      "global": "Keine spezifischen internationalen Ereignisse mit Bezug zum Kanton Bern identifiziert.",
+      "schweiz": "Die SBB hat seit 13. November 2026 ein automatisiertes System zur Wiederherstellung der Bahnstromversorgung nach einem Blackout in Betrieb genommen, das die Ausfalldauer von mehreren Stunden auf rund fünf Minuten verkürzt; daneben vereinzelte, unzusammenhängende lokale Stromausfälle in anderen Kantonen.",
+      "bern": "Das BKW-Verteilnetz verzeichnete im Beobachtungszeitraum mehrere, meist kurze und teils geplante Unterbrüche in verschiedenen Gemeinden (u. a. Köniz, Thun, Grindelwald), ohne erkennbaren systemischen Zusammenhang.",
+      "fazit": "Keine kritischen Engpässe; die Resilienzverbesserung bei der Bahnstromversorgung wirkt sich positiv auf das Gesamtsystem aus."
+    },
+    {
+      "id": "mobilitaet",
+      "name": "Mobilität",
+      "icon": "🚆",
+      "status": "normal",
+      "trend": "sinkend",
+      "global": "Keine spezifischen internationalen Ereignisse mit unmittelbarem Bezug zum Kanton Bern identifiziert.",
+      "schweiz": "Die verbesserte Resilienz der Bahnstromversorgung reduziert das Risiko längerer bahnbedingter Verkehrsunterbrüche; keine grösseren Verkehrsstörungen im Berichtszeitraum festgestellt.",
+      "bern": "Keine spezifischen Vorfälle im Strassen-, Schienen- oder Flugverkehr im Kanton Bern identifiziert; Bern profitiert als Bahnknotenpunkt indirekt von der verbesserten Bahnstrom-Resilienz.",
+      "fazit": "Stabile Lage mit leicht verbesserter Resilienz im Bahnbereich."
+    },
+    {
+      "id": "bargeld",
+      "name": "Bargeldversorgung und Zahlungsverkehr",
+      "icon": "💳",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine einschlägigen internationalen Berichte zu Störungen im Zahlungsverkehr mit Bezug zum Kanton Bern gefunden.",
+      "schweiz": "Keine konkreten Störungsereignisse bei Bancomaten oder Zahlungssystemen im Berichtszeitraum identifiziert.",
+      "bern": "Keine Vorkommnisse bei der Bargeldversorgung im Kanton Bern dokumentiert.",
+      "fazit": "Keine relevante Entwicklung im Berichtszeitraum."
+    },
+    {
+      "id": "kommunikation",
+      "name": "Kommunikation",
+      "icon": "📡",
+      "status": "beobachtung",
+      "trend": "stabil",
+      "global": "Keine spezifischen internationalen Ereignisse mit Bezug zum Kanton Bern identifiziert.",
+      "schweiz": "Am 18. November 2026 kam es zu einer mehrstündigen, schweizweiten Störung des Salt-Netzes (Festnetzinternet und Mobilfunk) von ca. 20:07 bis 22:56 Uhr, mit Schwerpunkt Genf, Waadt und Freiburg; eine offizielle Ursache wurde nicht kommuniziert.",
+      "bern": "Der Kanton Bern war von der Salt-Störung nur marginal betroffen; eine spürbare Beeinträchtigung der Kommunikationsinfrastruktur ist nicht dokumentiert.",
+      "fazit": "Kurzzeitige, regional begrenzte Anbieterstörung, bereits behoben, ohne wesentliche Bern-spezifische Auswirkung."
+    },
+    {
+      "id": "unterbringung",
+      "name": "Unterbringung",
+      "icon": "🏠",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine einschlägigen internationalen Berichte zu Unterbringungsengpässen mit Bezug zum Kanton Bern gefunden.",
+      "schweiz": "Keine konkreten Ereignisse wie akute Unterbringungsengpässe oder Grossschadensereignisse mit Evakuierungsbedarf im Berichtszeitraum identifiziert.",
+      "bern": "Keine Vorkommnisse im Bereich Unterbringung im Kanton Bern dokumentiert.",
+      "fazit": "Keine relevante Entwicklung im Berichtszeitraum."
+    },
+    {
+      "id": "sicherheit",
+      "name": "Sicherheit",
+      "icon": "🛡️",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine spezifischen internationalen Ereignisse mit unmittelbarem Bezug zum Kanton Bern identifiziert.",
+      "schweiz": "Der Bundesrat hat am 25. November 2026 eine administrative Revision der Verordnung über den Sozialfonds für Verteidigung und Bevölkerungsschutz verabschiedet; diese betrifft Unterstützungsleistungen für Einsatzkräfte und hat keine unmittelbare Auswirkung auf die operative Sicherheitslage.",
+      "bern": "Keine konkreten Vorfälle mit Sicherheitsrelevanz im Kanton Bern im Berichtszeitraum identifiziert.",
+      "fazit": "Keine sicherheitsrelevante operative Entwicklung; einzige Änderung ist administrativ-organisatorischer Natur."
+    }
+  ]
+}
