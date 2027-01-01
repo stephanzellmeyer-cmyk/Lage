@@ -2,6 +2,10 @@
   "titel": "Bevölkerungsschutz-Lage Kanton Bern",
   "berichte": [
     {
+      "id": "2027-01",
+      "label": "Januar 2027"
+    },
+    {
       "id": "2026-12",
       "label": "Dezember 2026"
     },
