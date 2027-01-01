@@ -1,0 +1,131 @@
+{
+  "id": "2027-01",
+  "monat": "Januar 2027",
+  "stand": "1. Januar 2027",
+  "entwurf": true,
+  "gesamtlage": {
+    "stufe": "beobachtung",
+    "titel": "Grundsätzlich stabile Lage mit zwei Beobachtungsschwerpunkten",
+    "text": "Der Kanton Bern zeigt sich im Berichtszeitraum (4. Dezember 2026 – 1. Januar 2027) in allen neun Versorgungssektoren grundsätzlich voll leistungsfähig bis unter Beobachtung. Keine Kategorie wurde als eingeschränkt oder kritisch eingestuft. Beobachtungsschwerpunkte sind die Sicherheitslage infolge der internationalen Spannungen nach dem US-Angriff auf Kuba sowie witterungsbedingte, punktuelle Energieunterbrüche durch das Sturmtief «Eric»."
+  },
+  "aktuelleLage": [
+    "Im Nachgang eines US-Militärschlags gegen Kuba kam es in der Stadt Bern zu wiederholten, mehrtägigen Demonstrationen gegen die US-Aussenpolitik vor der US-Botschaft, verbunden mit grossem Polizeiaufgebot und einem glimpflich verlaufenen Sicherheitsalarm wegen eines verdächtigen Gegenstands.",
+    "Das Sturmtief «Eric» erreichte die Schweiz um Silvester mit Orkanböen bis 160 km/h und wirkte sich auf Energieversorgung und Mobilität aus; im Kanton Bern wurde ein lokaler, vorübergehender Stromausfall in Steffisburg gemeldet.",
+    "Daneben bestehen einzelne, räumlich und zeitlich begrenzte Vorfälle (Diebstähle an Weihnachtsmärkten, ausgebranntes Fahrzeug auf der A1, Zugsverspätung wegen ausgebrochener Schafe) ohne systemische Relevanz für den Bevölkerungsschutz.",
+    "Für mehrere Sektoren (Wasser, Lebensmittel, Kommunikation, Bargeld, Unterbringung) wurden im Berichtszeitraum keine konkreten Ereignisse mit Bezug zum Kanton Bern identifiziert."
+  ],
+  "entwicklungWochen": [
+    "Anfang–Mitte Dezember 2026: Steffisburg zeitweise ohne Stromversorgung; organisierte Diebesgruppen an Weihnachtsmärkten gemeldet; Fahrzeugbrand auf der A1 sowie kurzzeitige Streckenstörung Langenthal–Bern durch entlaufene Schafe.",
+    "29./30. Dezember 2026: Zwei aufeinanderfolgende Demonstrationstage (je rund 200 Personen) gegen die US-Aussenpolitik vor der US-Botschaft in Bern; Grossaufgebot der Kantonspolizei zur Abriegelung der Botschaft; ein verdächtiger Gegenstand wurde nach Prüfung entwarnt.",
+    "30. Dezember 2026: Rekordandrang in Schweizer Skigebieten mit langen Wartezeiten an Bergbahnen.",
+    "31. Dezember 2026: Sturmtief «Eric» erreicht die Schweiz mit Orkanböen bis 160 km/h, landesweite Auswirkungen auf Verkehr und Energie.",
+    "31. Dezember 2026/1. Januar 2027: Ausschreitungen in der Silvesternacht in Zürich (Gummischrotabwehr, 17 Festnahmen) als nationaler Sicherheitskontext, nicht Kanton Bern."
+  ],
+  "tendenzen": [
+    "Solange die internationale Lage rund um den US-Angriff auf Kuba angespannt bleibt, ist mit weiteren, zeitlich begrenzten Kundgebungen vor der US-Botschaft in Bern sowie erhöhtem Polizeiaufgebot in der Innenstadt zu rechnen; einzelne Fehlalarme sind angesichts erhöhter Sensibilität wahrscheinlich.",
+    "Die Wintersturmlage dürfte in den ersten Januartagen Nachwirkungen zeigen (Aufräumarbeiten, ggf. weitere lokale, kurzzeitige Stromunterbrüche bei Folgestürmen); ein systemisches Risiko für die Energieversorgung im Kanton Bern zeichnet sich nicht ab.",
+    "Der Besucheransturm in Schweizer Skigebieten dürfte sich über die Sportferien fortsetzen und lokal zu Kapazitätsspitzen bei Verkehrsinfrastruktur und Bergrettung führen.",
+    "Die gemeldete Häufung organisierter Diebstähle an Weihnachtsmärkten dürfte mit deren saisonalem Ende zurückgehen."
+  ],
+  "sektoren": [
+    {
+      "id": "wasser",
+      "name": "Wasserversorgung",
+      "icon": "💧",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine konkreten Ereignisse mit Bezug zur Wasserversorgung im Berichtszeitraum identifiziert.",
+      "schweiz": "Keine spezifischen Vorfälle gemeldet.",
+      "bern": "Keine relevante aktuelle Entwicklung für den Kanton Bern identifiziert.",
+      "fazit": "Stabile Grundlage ohne dokumentierte Beeinträchtigung."
+    },
+    {
+      "id": "lebensmittel",
+      "name": "Lebensmittelversorgung",
+      "icon": "🥖",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine konkreten Vorfälle wie Engpässe oder Rückrufe im Berichtszeitraum gefunden.",
+      "schweiz": "Keine spezifischen Versorgungsstörungen gemeldet.",
+      "bern": "Keine relevante aktuelle Entwicklung für den Kanton Bern identifiziert.",
+      "fazit": "Stabile Grundlage ohne dokumentierte Beeinträchtigung."
+    },
+    {
+      "id": "medizin",
+      "name": "Medizinische Versorgung",
+      "icon": "🏥",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine akuten Kapazitätsengpässe gemeldet; indirekter Bezug durch die Gedenkfeier für die Brandopfer von Crans-Montana, die erneute Aufmerksamkeit auf Brandschutz und psychosoziale Nachsorge lenkte.",
+      "schweiz": "Saisonaler Besucheransturm in alpinen Wintersportgebieten kann Fallzahlen bei Bergrettung und Notfallmedizin erhöhen.",
+      "bern": "Keine spezifischen Vorfälle im Kanton Bern identifiziert.",
+      "fazit": "Keine akute Beeinträchtigung; saisonale Mehrbelastung in touristischen Gebieten als Beobachtungspunkt."
+    },
+    {
+      "id": "energie",
+      "name": "Energieversorgung",
+      "icon": "⚡",
+      "status": "beobachtung",
+      "trend": "stabil",
+      "global": "Eine mögliche Entspannung bei der zuvor als Risiko geltenden Blockade der Strasse von Hormuz wird berichtet, wobei die Branche weiterhin skeptisch bleibt.",
+      "schweiz": "Das Sturmtief «Eric» erreichte die Schweiz mit Böen bis 160 km/h, was zu witterungsbedingten, lokalen Stromunterbrüchen führen kann; ein landesweiter systemischer Ausfall wurde nicht gemeldet.",
+      "bern": "Lokaler, vorübergehender Stromausfall in Steffisburg, rasch behoben.",
+      "fazit": "Punktuelle, witterungsbedingte Unterbrüche, keine strukturelle Gefährdung der Versorgungssicherheit."
+    },
+    {
+      "id": "mobilitaet",
+      "name": "Mobilität",
+      "icon": "🚆",
+      "status": "beobachtung",
+      "trend": "stabil",
+      "global": "Keine spezifischen, über die Schweiz hinausgehenden Ereignisse identifiziert.",
+      "schweiz": "Sturmtief «Eric» beeinträchtigte landesweit den Verkehr; zusätzlich sorgte ein starker Ansturm auf Schweizer Skigebiete mit teils Rekordzahlen für lange Wartezeiten an Bergbahnen.",
+      "bern": "Kleinere, rasch behobene Einzelvorfälle: ein ausgebranntes Fahrzeug auf der A1 sowie eine kurzzeitige Streckenstörung zwischen Langenthal und Bern durch zwei ausgebrochene Schafe.",
+      "fazit": "Temporäre, saisonal bedingte Mehrbelastung, keine strukturelle Einschränkung der Mobilität im Kanton Bern."
+    },
+    {
+      "id": "bargeld",
+      "name": "Bargeldversorgung und Zahlungsverkehr",
+      "icon": "💳",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine relevanten Ereignisse identifiziert.",
+      "schweiz": "Lediglich eine lokale, nicht sicherheitsrelevante Meldung zu einem Bargeldlos-Markt; keine Hinweise auf Versorgungsstörungen.",
+      "bern": "Keine relevante aktuelle Entwicklung für den Kanton Bern identifiziert.",
+      "fazit": "Stabile Grundlage ohne dokumentierte Beeinträchtigung."
+    },
+    {
+      "id": "kommunikation",
+      "name": "Kommunikation",
+      "icon": "📡",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine Vorfälle zu Ausfällen von Telekommunikations- oder Internetinfrastruktur identifiziert.",
+      "schweiz": "Keine spezifischen Vorfälle gemeldet.",
+      "bern": "Keine relevante aktuelle Entwicklung für den Kanton Bern identifiziert.",
+      "fazit": "Stabile Grundlage ohne dokumentierte Beeinträchtigung."
+    },
+    {
+      "id": "unterbringung",
+      "name": "Unterbringung",
+      "icon": "🏠",
+      "status": "normal",
+      "trend": "stabil",
+      "global": "Keine konkreten Ereignisse identifiziert.",
+      "schweiz": "Keine spezifischen Vorfälle gemeldet.",
+      "bern": "Keine Notunterbringungen oder Ausfälle von Unterkunftskapazitäten im Berichtszeitraum festgestellt.",
+      "fazit": "Stabile Grundlage ohne dokumentierte Beeinträchtigung."
+    },
+    {
+      "id": "sicherheit",
+      "name": "Sicherheit",
+      "icon": "🛡️",
+      "status": "beobachtung",
+      "trend": "steigend",
+      "global": "Ein US-Militärschlag gegen Kuba Ende Dezember 2026 erhöhte die internationale Spannungslage; die Schweiz signalisierte ihre Bereitschaft zur Vermittlung.",
+      "schweiz": "Als Reaktion auf den Kuba-Angriff kam es zu wiederholten Protesten gegen die US-Aussenpolitik; in der Silvesternacht in Zürich setzte die Polizei Gummischrot ein und nahm 17 Personen fest; zudem wird über grenzüberschreitende organisierte Kriminalität (Verlagerung aus Frankreich nach Genf) berichtet.",
+      "bern": "An mindestens zwei aufeinanderfolgenden Tagen (29./30. Dezember 2026) fanden Demonstrationen mit rund 200 Teilnehmenden gegen die US-Aussenpolitik vor der US-Botschaft in Bern statt, begleitet von einem Grossaufgebot der Kantonspolizei; ein als verdächtig gemeldeter Gegenstand wurde entwarnt. Zusätzlich wurden an Weihnachtsmärkten organisierte Diebesgruppen festgestellt, die vor allem Schmuck entwendeten.",
+      "fazit": "Ereignisgetriebene, vorübergehende Mehrbelastung der Polizei durch geopolitisch motivierte Kundgebungen und vereinzelte Eigentumsdelikte; keine Hinweise auf eine grundsätzliche Verschlechterung der öffentlichen Sicherheitslage im Kanton Bern."
+    }
+  ]
+}
